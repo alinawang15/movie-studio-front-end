@@ -24,9 +24,17 @@ export const appKey = () => required("GRAPHON_ENGINE_APP_KEY");
  * server start (everyone is signed out on restart). Production must set it.
  */
 let devSecret: string | null = null;
+let warnedDemoSecret = false;
 export function sessionSecret(): string {
   const value = process.env.SESSION_SECRET;
   if (value) return value;
+  if (process.env.DEMO_MODE === "1") {
+    // In the demo anyone can pick any desk, so a guessable secret gives nothing away,
+    // and a fixed one keeps sessions valid across serverless instances. Real mode refuses.
+    if (!warnedDemoSecret) console.warn("SESSION_SECRET is not set; demo mode is using a built-in one.");
+    warnedDemoSecret = true;
+    return "continuity-demo-session-secret";
+  }
   if (process.env.NODE_ENV === "production") throw new MissingSetting("SESSION_SECRET");
   return (devSecret ??= randomBytes(32).toString("hex"));
 }
