@@ -1,0 +1,40 @@
+{
+  "name": "continuity-poc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "World-continuity search pilot on Graphon Engine: setup, sample data and permission tests.",
+  "engines": {
+    "node": ">=22.9"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "dev:mock": "node scripts/mock-engine.mjs 8787 --seed",
+    "build": "node scripts/build-demo-data.mjs && next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "check": "npm run lint && npm run typecheck && npm test",
+    "setup": "node --env-file-if-exists=.env.local scripts/setup.mjs",
+    "setup:dry": "node scripts/setup.mjs --dry-run",
+    "verify": "node --env-file-if-exists=.env.local scripts/verify-permissions.mjs",
+    "mock": "node scripts/mock-engine.mjs",
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "demo-data": "node scripts/build-demo-data.mjs",
+    "dev:demo": "DEMO_MODE=1 next dev"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.43",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "10.17.0",
+    "eslint-config-next": "16.5.1",
+    "typescript": "5.9.3"
+  }
+}

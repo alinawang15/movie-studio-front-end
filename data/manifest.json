@@ -1,0 +1,47 @@
+{
+  "note": "Sample files for the continuity pilot. Each path is both the Engine path and, under data/sample, the local file. All content is invented.",
+  "files": [
+    {
+      "path": "/shared/series-bible.txt",
+      "content_type": "text/plain",
+      "metadata": { "franchise": "saltglass", "film": "series", "kind": "bible", "production_status": "released", "characters": ["Mara Quill", "Tobin Reyes", "The Archivist", "Old Hessa", "Elias Reyes"] }
+    },
+    {
+      "path": "/shared/films/saltglass-1-the-drowned-coast/script-excerpts.txt",
+      "content_type": "text/plain",
+      "metadata": { "franchise": "saltglass", "film": "saltglass-1", "kind": "script", "production_status": "released", "characters": ["Mara Quill", "Tobin Reyes", "Elias Reyes", "The Archivist"] }
+    },
+    {
+      "path": "/shared/films/saltglass-2-ember-tide/script-excerpts.txt",
+      "content_type": "text/plain",
+      "metadata": { "franchise": "saltglass", "film": "saltglass-2", "kind": "script", "production_status": "released", "characters": ["Mara Quill", "Tobin Reyes", "Old Hessa", "Ines Quill"] }
+    },
+    {
+      "path": "/editorial/films/saltglass-3-lowtide/draft-v4.txt",
+      "content_type": "text/plain",
+      "metadata": { "franchise": "saltglass", "film": "saltglass-3", "kind": "script", "production_status": "in_production", "characters": ["Mara Quill", "Tobin Reyes", "Old Hessa", "Elias Reyes", "The Archivist"] }
+    },
+    {
+      "path": "/editorial/films/saltglass-3-lowtide/editor-notes-reel-2.txt",
+      "content_type": "text/plain",
+      "metadata": { "franchise": "saltglass", "film": "saltglass-3", "kind": "editor_notes", "production_status": "in_production", "characters": ["Mara Quill", "Tobin Reyes", "Old Hessa", "Elias Reyes"] }
+    },
+    {
+      "path": "/marketing/campaigns/saltglass-3/campaign-brief.txt",
+      "content_type": "text/plain",
+      "metadata": { "franchise": "saltglass", "film": "saltglass-3", "kind": "campaign_brief", "production_status": "in_production", "characters": ["Mara Quill", "Tobin Reyes", "The Archivist"] }
+    },
+    {
+      "path": "/marketing/campaigns/saltglass-3/trailer-1-cut-list.txt",
+      "content_type": "text/plain",
+      "metadata": { "franchise": "saltglass", "film": "saltglass-3", "kind": "trailer_cut_list", "production_status": "in_production", "characters": ["Mara Quill", "Tobin Reyes", "The Archivist"] }
+    }
+  ],
+  "canaries": [
+    { "query": "GREYWATER", "mode": "keyword", "path": "/editorial/films/saltglass-3-lowtide/editor-notes-reel-2.txt" },
+    { "query": "Elias Reyes is the Archivist", "mode": "keyword", "path": "/editorial/films/saltglass-3-lowtide/draft-v4.txt" },
+    { "query": "Operation Brightwater", "mode": "keyword", "path": "/marketing/campaigns/saltglass-3/campaign-brief.txt" },
+    { "query": "Harbour & Pine", "mode": "keyword", "path": "/marketing/campaigns/saltglass-3/campaign-brief.txt" },
+    { "query": "blackwood", "mode": "keyword", "path": "/shared/films/saltglass-2-ember-tide/script-excerpts.txt" }
+  ]
+}
