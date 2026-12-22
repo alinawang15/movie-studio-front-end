@@ -1,0 +1,123 @@
+{
+  "files": [
+    {
+      "path": "/shared/series-bible.txt",
+      "content_type": "text/plain",
+      "metadata": {
+        "franchise": "saltglass",
+        "film": "series",
+        "kind": "bible",
+        "production_status": "released",
+        "characters": [
+          "Mara Quill",
+          "Tobin Reyes",
+          "The Archivist",
+          "Old Hessa",
+          "Elias Reyes"
+        ]
+      },
+      "text": "SALTGLASS — SERIES BIBLE (CANON)\nStatus: Locked canon for released films 1 and 2. Fictional sample data for the continuity pilot.\n\nWORLD\n- The story is set on the Lantern Coast in the year 412 After the Flood (A.F.). Film 1 takes place in spring 412 A.F.; Film 2 takes place in winter 413 A.F.\n- The sea rose four centuries ago and drowned the old cities. Their towers still stand in the shallows and are called the Drowned Coast.\n- The Saltglass Lantern is a lamp made of green sea-glass. When lit, it shows the dead as they were in life. Every use costs the holder one memory, chosen by the Lantern, never by the holder.\n- Only someone who has lost a family member to the sea can light the Lantern.\n\nCHARACTERS\nMara Quill\n- Captain of the ship Gannet's Wake. Age 34 in Film 1.\n- Grey eyes. Short black hair, cut with a knife, never by a barber.\n- Burn scar across her LEFT palm, from grabbing the Saltglass Lantern bare-handed in Film 1, Scene 14. Every later appearance must show the scar on the left palm.\n- Has used the Lantern four times in total (once in Film 1, three times in Film 2).\n- In Film 2, Scene 31, the Lantern takes her memory of her mother's face. From that point she cannot picture or describe her mother's face. She still remembers her mother's voice and name (Ines Quill).\n\nTobin Reyes\n- Navigator of Gannet's Wake. Age 29 in Film 1.\n- His older brother, Elias Reyes, drowned at the Drowned Coast in Film 1, Scene 22. His body was never recovered.\n- In Film 2 he gets a compass-rose tattoo on his RIGHT forearm to honour Elias.\n- Left-handed. Writes with his left hand in every scene.\n\nThe Archivist\n- Masked antagonist introduced at the end of Film 1. Collects Saltglass shards to build a second Lantern.\n- Face never shown in Films 1 or 2. Speaks through a brass voice-box, so the voice is never identifiable.\n- Identity is not revealed in released canon.\n\nOld Hessa\n- Lighthouse keeper at Corran Point. Taught Mara to sail. Dies of fever in Film 2, Scene 12. She cannot appear alive in any later timeline scene.\n\nTHE SHIP: GANNET'S WAKE\n- Two-masted schooner, hull painted dark red with a white waterline.\n- The mainmast breaks in the storm in Film 2, Scene 19. It is replaced with a blackwood mast in Film 2, Scene 24. From then on the mainmast is black.\n- Figurehead: a gannet with one wing raised.\n\nCONTINUITY RULES FOR WRITERS AND EDITORS\n1. Mara's scar is on the left palm. Never the right.\n2. After Film 2, Scene 31, Mara cannot recall her mother's face.\n3. Old Hessa is dead after Film 2, Scene 12.\n4. The Gannet's Wake mainmast is black after Film 2, Scene 24.\n5. Tobin's tattoo is on the right forearm, and he is left-handed.\n"
+    },
+    {
+      "path": "/shared/films/saltglass-1-the-drowned-coast/script-excerpts.txt",
+      "content_type": "text/plain",
+      "metadata": {
+        "franchise": "saltglass",
+        "film": "saltglass-1",
+        "kind": "script",
+        "production_status": "released",
+        "characters": [
+          "Mara Quill",
+          "Tobin Reyes",
+          "Elias Reyes",
+          "The Archivist"
+        ]
+      },
+      "text": "SALTGLASS: THE DROWNED COAST\nShooting script — selected scenes. Released film. Fictional sample data.\n\n14 EXT. DROWNED COAST — FLOODED BELL TOWER — NIGHT\n\nRain. The Gannet's Wake rides at anchor beside a bell tower half under the sea. MARA QUILL (34, grey eyes, knife-cut black hair) climbs the tower stairs. The SALTGLASS LANTERN sits in an alcove, glowing green.\n\nIt begins to slide toward the water. Mara grabs it with her LEFT hand, bare.\n\nSteam. She screams but does not let go.\n\n                    TOBIN (O.S.)\n          Mara! Drop it!\n\n                    MARA\n          If I drop it, it's gone for good.\n\nShe wraps the Lantern in her coat. Her left palm is burned raw.\n\n15 INT. GANNET'S WAKE — CAPTAIN'S CABIN — LATER\n\nTobin REYES (29) bandages Mara's left palm. He ties the knot with his left hand.\n\n                    TOBIN\n          That's going to scar.\n\n                    MARA\n          Good. I'll remember tonight, then.\n\nThe Lantern sits on the table, dark.\n\n22 EXT. DROWNED COAST — THE SUNKEN ARCADE — DAWN\n\nA rowboat moves between drowned columns. ELIAS REYES (33), Tobin's older brother, rows. Tobin sits at the bow.\n\nA swell lifts the boat and slams it into a column. Elias goes over the side. Tobin dives after him, but the current pulls Elias under the arcade and out of sight.\n\nTobin surfaces alone, screaming his brother's name. Elias is never found.\n\n30 INT. ARCHIVE VAULT — NIGHT\n\nShelves of glass shards. A figure in a brass MASK stands among them: THE ARCHIVIST. A voice-box at the throat turns every word into a metallic drone.\n\n                    THE ARCHIVIST\n          One Lantern shows the dead.\n          Two Lanterns will bring them back.\n\nThe Archivist places a green shard into an empty frame. End of film.\n"
+    },
+    {
+      "path": "/shared/films/saltglass-2-ember-tide/script-excerpts.txt",
+      "content_type": "text/plain",
+      "metadata": {
+        "franchise": "saltglass",
+        "film": "saltglass-2",
+        "kind": "script",
+        "production_status": "released",
+        "characters": [
+          "Mara Quill",
+          "Tobin Reyes",
+          "Old Hessa",
+          "Ines Quill"
+        ]
+      },
+      "text": "SALTGLASS: EMBER TIDE\nShooting script — selected scenes. Released film. Fictional sample data.\n\n12 INT. CORRAN POINT LIGHTHOUSE — KEEPER'S ROOM — NIGHT\n\nOLD HESSA (70s), feverish, lies in a narrow bed. Mara sits beside her and holds her hand. The scar on Mara's left palm is visible against Hessa's skin.\n\n                    OLD HESSA\n          You sail better than I ever did.\n          Don't let the glass take all of you.\n\nHessa's breathing slows and stops. Mara stays until the lamp burns out.\n\n19 EXT. OPEN SEA — GANNET'S WAKE — STORM — NIGHT\n\nLightning. The mainmast cracks and falls across the deck. Tobin cuts the rigging free with an axe, swinging left-handed.\n\n24 EXT. KESTREL HARBOUR — SHIPYARD — DAY\n\nShipwrights raise a new mainmast of polished BLACKWOOD. The Gannet's Wake now has one pale mast and one black one.\n\n                    SHIPWRIGHT\n          Blackwood won't break. It'll outlast the hull.\n\n27 INT. TATTOO PARLOUR — KESTREL HARBOUR — NIGHT\n\nTobin sits with his RIGHT forearm on the table. A tattooist finishes a compass rose.\n\n                    TOBIN\n          Elias always knew where north was.\n          I never did.\n\n31 INT. GANNET'S WAKE — CAPTAIN'S CABIN — NIGHT\n\nMara lights the Saltglass Lantern for the third time this voyage. Green light fills the cabin. The ghost of her mother, INES QUILL, appears and smiles.\n\nThe light flares. Ines's face blurs into fog.\n\n                    MARA\n          No. No, not her face.\n\nThe ghost fades. Mara grabs a pencil and tries to draw her mother. The face stays blank.\n\n                    MARA (CONT'D)\n          I can hear her. I can't see her.\n\nFrom this scene on, Mara can no longer recall her mother's face.\n"
+    },
+    {
+      "path": "/editorial/films/saltglass-3-lowtide/draft-v4.txt",
+      "content_type": "text/plain",
+      "metadata": {
+        "franchise": "saltglass",
+        "film": "saltglass-3",
+        "kind": "script",
+        "production_status": "in_production",
+        "characters": [
+          "Mara Quill",
+          "Tobin Reyes",
+          "Old Hessa",
+          "Elias Reyes",
+          "The Archivist"
+        ]
+      },
+      "text": "SALTGLASS 3 (WORKING TITLE: LOWTIDE)\nDraft v4 — IN PRODUCTION — EDITORIAL ONLY. Do not share with marketing. Fictional sample data.\n\nCONFIDENTIAL STORY POINT: Elias Reyes survived the Drowned Coast. Elias Reyes is the Archivist. He wants the second Lantern so he can bring back the people the sea took, starting with his own drowned crew. The reveal happens in Scene 41.\n\n8 INT. GANNET'S WAKE — CAPTAIN'S CABIN — DAY\n\nMara studies a chart. She rubs the burn scar on her RIGHT palm.\n\n[EDITOR FLAG: canon puts the scar on the LEFT palm. Check against the series bible.]\n\n                    MARA\n          My mother had a face you could\n          see across a harbour. Sharp nose,\n          green eyes, a gap in her teeth.\n\n[EDITOR FLAG: Mara lost the memory of her mother's face in Film 2, Scene 31. She should not be able to describe it.]\n\n15 EXT. CORRAN POINT — LIGHTHOUSE STEPS — DUSK\n\nOLD HESSA waves from the lighthouse door as the Gannet's Wake passes.\n\n[EDITOR FLAG: Hessa died in Film 2, Scene 12. This must be a vision or be cut.]\n\n22 EXT. OPEN SEA — GANNET'S WAKE — DAY\n\nWide shot. The ship's two pale masts against a clear sky.\n\n[EDITOR FLAG: mainmast should be black blackwood after Film 2, Scene 24.]\n\n41 INT. ARCHIVE VAULT — NIGHT\n\nThe Archivist faces Tobin across a frame holding the nearly finished second Lantern. The Archivist removes the brass mask. It is ELIAS REYES, older, scarred by salt.\n\n                    ELIAS\n          The sea didn't keep me, little brother.\n          It taught me what it keeps.\n\nTobin's left hand drops to his knife. The compass tattoo on his right forearm is visible.\n"
+    },
+    {
+      "path": "/editorial/films/saltglass-3-lowtide/editor-notes-reel-2.txt",
+      "content_type": "text/plain",
+      "metadata": {
+        "franchise": "saltglass",
+        "film": "saltglass-3",
+        "kind": "editor_notes",
+        "production_status": "in_production",
+        "characters": [
+          "Mara Quill",
+          "Tobin Reyes",
+          "Old Hessa",
+          "Elias Reyes"
+        ]
+      },
+      "text": "SALTGLASS 3 — EDITOR NOTES, REEL 2\nEDITORIAL ONLY. Fictional sample data.\n\nAssembly cut, reel 2 (Scenes 14–27). Running time 21m 40s.\n\n1. Scene 15 (Hessa on the lighthouse steps): we shot it as written, but it breaks canon because Hessa is dead. Proposal: recut as a Lantern vision with the green grade, or drop it. Director to decide.\n2. Scene 18: the reshoot of Mara at the helm is scheduled for the second week of February. Wardrobe must put the scar prosthetic on her LEFT palm. The first unit shot it on the right palm by mistake.\n3. Scene 22: VFX must paint the mainmast black in all wide shots. Twelve shots affected. Ticket VFX-2231.\n4. Scene 26: Tobin's knife hand is wrong in two takes (right hand). Use take 4, where he is left-handed.\n5. Protect the Scene 41 reveal (Elias is the Archivist). No reveal frames go to the trailer house. Marketing gets cleared selects only.\n\nCodename for the reveal footage on the server: GREYWATER.\n"
+    },
+    {
+      "path": "/marketing/campaigns/saltglass-3/campaign-brief.txt",
+      "content_type": "text/plain",
+      "metadata": {
+        "franchise": "saltglass",
+        "film": "saltglass-3",
+        "kind": "campaign_brief",
+        "production_status": "in_production",
+        "characters": [
+          "Mara Quill",
+          "Tobin Reyes",
+          "The Archivist"
+        ]
+      },
+      "text": "SALTGLASS 3 — CAMPAIGN BRIEF\nMARKETING ONLY. Embargoed. Fictional sample data.\n\nRELEASE\n- Theatrical release date moved from 5 November 2027 to 19 November 2027. Not public until the announcement on 2 June 2027.\n- Title reveal at the summer fan convention. The public title is still under discussion. Do not use the internal working title in any material.\n\nCAMPAIGN NAME: Operation Brightwater\n\nPARTNERSHIP\n- Co-promotion with Harbour & Pine (fictional outerwear brand): a \"Mara Quill sea coat\" replica. Contract value and terms are confidential until signing on 15 March 2027.\n\nKEY MESSAGES (draft)\n- \"Every light has a price.\" The Lantern costs a memory each time it is used.\n- Lead with Mara and Tobin's friendship and the hunt for the Archivist.\n- Focus on Mara's sacrifice: she can no longer picture her mother's face.\n\nASSET RULES\n- Mara's scar is on her LEFT palm. Flip any key art where it appears on the right.\n- The Gannet's Wake has one black mast since Film 2. Use updated ship renders only.\n- Do not show or name Old Hessa in new material. The character died in Film 2.\n\nBUDGET\n- Paid media budget: 18.4M. Split: 55% digital, 30% TV, 15% outdoor.\n"
+    },
+    {
+      "path": "/marketing/campaigns/saltglass-3/trailer-1-cut-list.txt",
+      "content_type": "text/plain",
+      "metadata": {
+        "franchise": "saltglass",
+        "film": "saltglass-3",
+        "kind": "trailer_cut_list",
+        "production_status": "in_production",
+        "characters": [
+          "Mara Quill",
+          "Tobin Reyes",
+          "The Archivist"
+        ]
+      },
+      "text": "SALTGLASS 3 — TEASER TRAILER 1, CUT LIST\nMARKETING ONLY. Fictional sample data.\n\nLength: 1m 52s. Trailer house: cleared selects only.\n\n00:00 Black. Sound of a bell underwater.\n00:04 Green light flares in the captain's cabin. Mara lights the Lantern.\n00:11 Card: EVERY LIGHT HAS A PRICE\n00:15 Gannet's Wake under full sail. Check the black mainmast is visible.\n00:22 Tobin looks at the compass tattoo on his right forearm.\n00:30 The Archivist in the vault, mask on. Brass voice-box line: \"Two Lanterns will bring them back.\"\n00:41 Storm montage.\n01:20 Mara's left palm, scar in close-up, closing around the Lantern handle.\n01:35 Title card held. Final title still to be approved.\n01:45 Date card: \"COMING NOVEMBER 2027\". Do not show the exact day.\n\nLegal review: pending. Music licence: \"Low Bell\" theme cue, cleared for teaser only.\n"
+    }
+  ]
+}
