@@ -281,3 +281,7 @@ button.cite:hover { background: var(--gold); color: var(--gold-ink); }
   .who-label { display: none; }
   .hero { margin-top: 6vh; }
 }
+.retry { margin-top: 1rem; }
+.rail .error { margin: 0 0 1rem; }
+.poster-card:disabled { opacity: 1; cursor: progress; }
+.poster-card[aria-busy="true"] .poster { box-shadow: 0 0 0 2px var(--blue-bright); }

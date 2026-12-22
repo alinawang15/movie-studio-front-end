@@ -41,13 +41,17 @@ const fetchSession = () => api<SessionResponse>("/api/session");
 export default function App() {
   const [session, setSession] = useState<SessionResponse | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [signInError, setSignInError] = useState<string | null>(null);
+  const [signingIn, setSigningIn] = useState<PersonaId | null>(null);
   const [tab, setTab] = useState<Tab>("ask");
 
   const load = useCallback(
     () =>
       fetchSession().then((res) => {
-        if (res.ok) setSession(res.data);
-        else setError(res.error.message);
+        if (res.ok) {
+          setSession(res.data);
+          setError(null);
+        } else setError(res.error.message);
       }),
     [],
   );
@@ -60,8 +64,12 @@ export default function App() {
   }, [load]);
 
   async function signIn(persona: PersonaId) {
+    // A failed sign-in shows next to the desks, so the next click simply tries again.
+    setSignInError(null);
+    setSigningIn(persona);
     const res = await api("/api/session", { body: { persona } });
-    if (!res.ok) return setError(res.error.message);
+    setSigningIn(null);
+    if (!res.ok) return setSignInError(res.error.message);
     setTab("ask");
     await load();
   }
@@ -71,7 +79,15 @@ export default function App() {
     await load();
   }
 
-  if (error) return <main className="wrap"><ErrorNote message={error} /></main>;
+  if (error)
+    return (
+      <main className="wrap">
+        <ErrorNote message={error} />
+        <button className="ghost retry" onClick={() => window.location.reload()}>
+          Try again
+        </button>
+      </main>
+    );
   if (!session) return <main className="wrap"><Spinner label="Loading…" /></main>;
 
   if (!session.user) {
@@ -97,9 +113,10 @@ export default function App() {
             <div className="rail-head">
               <h2 id="choose">Choose your desk</h2>
             </div>
+            {signInError && <ErrorNote message={`${signInError} Pick a desk to try again.`} />}
             <div className="posters">
               {session.personas.map((p) => (
-                <button key={p.id} className="poster-card" onClick={() => signIn(p.id)}>
+                <button key={p.id} className="poster-card" onClick={() => signIn(p.id)} disabled={signingIn !== null} aria-busy={signingIn === p.id}>
                   <span className={`poster art-${p.id}`}>
                     <span className="poster-tag">Sign in</span>
                     <span className="poster-name">{p.label}</span>
