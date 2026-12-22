@@ -88,7 +88,7 @@ On Vercel, set these environment variables:
 | Variable | Value |
 |---|---|
 | `DEMO_MODE` | `1` |
-| `SESSION_SECRET` | a long random string (`openssl rand -hex 32`); sign-in refuses to work in production without it |
+| `SESSION_SECRET` | a long random string (`openssl rand -hex 32`). The demo falls back to a built-in one if it's missing, since anyone can pick any desk there. Outside demo mode, sign-in refuses to work in production without it. |
 
 Limits of the demo:
 - State is in memory. It resets when the server restarts, and on Vercel whenever a new instance starts. Different instances can briefly show different uploads.
